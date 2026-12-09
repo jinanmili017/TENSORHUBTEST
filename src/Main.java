@@ -15,6 +15,7 @@ public class Main {
         System.out.println("4.退出");
         System.out.println("5.添加图书");
         System.out.println("请输入您的选择：");
+        System.out.println("demo1");
         choice = sc.nextInt();//接收用户输入的功能选择
         switch (choice) {
             case 1:
