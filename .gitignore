@@ -1,8 +1,0 @@
-# 编译产物
-out/
-target/
-*.class
-
-# IDEA 本地配置
-.idea/
-*.iml
